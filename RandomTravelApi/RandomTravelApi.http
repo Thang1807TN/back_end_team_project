@@ -1,0 +1,6 @@
+@RandomTravelApi_HostAddress = http://localhost:5218
+
+GET {{RandomTravelApi_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
